@@ -73,5 +73,25 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 ### eSIM flow diagram with LPA, RSP and eUICC, without interface and later Application flow
 ![Screenshot 2024-04-05 at 8 43 59 AM](https://github.com/Blockchain-Powered-eSIM/LPA/assets/75042859/a416c6ee-07d3-4e70-8eb4-9c78429e142f)
 
+- Access requests that is being made in the whole system
+- Integration Point(Right behind AUTH LAYER(vertically))
+- Key Functionality
+- Integration flow chart of EID, LPA, and SM-DP+ credentials for cryptographic wallet creation.
+
+## References:
+
+- [GSMA eSIM Whitepaper](https://www.gsma.com/esim/wp-content/uploads/2018/12/esim-whitepaper.pdf)
+- [Blockchain Powered eSIM First Draft](https://github.com/ArpitxGit/Blockchain-Powered-eSIM/wiki)
+- [Android Making an LPA App](https://source.android.com/docs/core/connect/esim-overview#making_an_lpa_app)
+- [OpenEUICC](https://gitea.angry.im/PeterCxy/OpenEUICC)(https://gitea.angry.im/PeterCxy/OpenEUICC)
+- [EID Definition and Assignment Process Version 1.0](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.29-1.0.pdf)
+- [GSMA eUICC PKI Certificate Policy Version 2.1](https://www.gsma.com/esim/wp-content/uploads/2021/02/SGP.14-v2.1.pdf)
+- **[Carrier privileges](https://source.android.com/docs/core/connect/esim-overview#carrier-privileges)**
+- [eSIM Remote Provisioning Architecture Version 1.1](https://www.gsma.com/iot/wp-content/uploads/2014/01/1.-GSMA-Embedded-SIM-Remote-Provisioning-Architecture-Version-1.1.pdf)
+- [IMEI Database](https://imeidb.gsma.com/imei/index#)
+- **[WHAT IS SM-DP+ ADDRESS? UNDERSTANDING ITS ROLE IN ESIM ACTIVATION](https://www.notion.so/Milestone-1-c3b18fc0005c42e5a63ab32db6a02cdd?pvs=21)**
+- [Generic eUICC Test Profile for Device Testing Version 2.0](https://www.gsma.com/newsroom/wp-content/uploads//TS.48-v2.0.pdf)
+- [SGP.26 RSP Test Certificates defintions Version 1.4](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.26-v1.4.pdf)
+- [RSP Architecture SGP.21 V3.1 1/Dec/23](https://www.gsma.com/esim/wp-content/uploads/2023/12/SGP.21-V3.1.pdf)
 
 ## _Look forward for specific wiki if you are interested in learning more about any components._
