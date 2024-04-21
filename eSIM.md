@@ -70,4 +70,8 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 
 **Using EID, we will be creating smart contract wallet for end users' that can be easily managed in our LPA for better UX.**
 
+### eSIM flow diagram with LPA, RSP and eUICC, without interface and later Application flow
+![Screenshot 2024-04-05 at 8 43 59 AM](https://github.com/Blockchain-Powered-eSIM/LPA/assets/75042859/a416c6ee-07d3-4e70-8eb4-9c78429e142f)
+
+
 ## _Look forward for specific wiki if you are interested in learning more about any components._
