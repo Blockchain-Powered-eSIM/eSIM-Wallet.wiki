@@ -68,6 +68,10 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 - However, the EID serves a different purpose than a PAN and thus has different administration rules.
 - In 2019, the GSMA was tasked by industry stakeholders to oversee the administration of EID.
 
+### Why EID?
+- It is _unique_, it is _something you have_ and _it's security is backed by hardware._  
+**It ties the user identity to the device hardware they own as an implicit two factor security.**
+
 **Using EID, we will be creating smart contract wallet for end users' that can be easily managed in our LPA for better UX.**
 
 ### eSIM flow diagram with LPA, RSP and eUICC, without interface and later Application flow
@@ -91,7 +95,7 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 - [IMEI Database](https://imeidb.gsma.com/imei/index#)
 - **[WHAT IS SM-DP+ ADDRESS? UNDERSTANDING ITS ROLE IN ESIM ACTIVATION](https://www.notion.so/Milestone-1-c3b18fc0005c42e5a63ab32db6a02cdd?pvs=21)**
 - [Generic eUICC Test Profile for Device Testing Version 2.0](https://www.gsma.com/newsroom/wp-content/uploads//TS.48-v2.0.pdf)
-- [SGP.26 RSP Test Certificates defintions Version 1.4](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.26-v1.4.pdf)
+- [SGP.26 RSP Test Certificates definitions Version 1.4](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.26-v1.4.pdf)
 - [RSP Architecture SGP.21 V3.1 1/Dec/23](https://www.gsma.com/esim/wp-content/uploads/2023/12/SGP.21-V3.1.pdf)
 
 **💡 Our long term goal is to create an open source blockchain powered eSIM which provides an LPA and leverages an open source RSP(Remote SIM Provisioning) and relies only on eUICC manufacturers, resulting in accessibility of wide range of application in the modern world and provides the users’ more services. And exceeds the number of services that are defined above, Our App currently identifies a user based on their unique device fingerprint.**
