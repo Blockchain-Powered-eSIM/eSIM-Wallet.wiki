@@ -6,34 +6,14 @@ Before getting into it, make sure to cover [breakdown of eSIM Technology and Key
 
 # LPA
 
-Blockchain Powered eSIM LPA App is an open source project which provides simple UX for managing eSIM profiles and blockchain wallets.
+Blockchain Powered eSIM LPA App is an open source project which provides simple UX for managing eSIM profiles and blockchain wallets to the end users.
 The below operations are work in progress to achieve EID access for to _identity end user_ uniquely for **Smart Contract Wallet** creation.
 
 - Access to the EID requires carrier privilege or the READ_PRIVILEGED_PHONE_STATE permission in Android as we are interacting with eUICC module.
     - EUICC Manager API
-        - [ ]  Fetch EID
-    - Telephony Manager API
-        
-        ✅ Fetch Phone Number 
-        
-    - Subscription Manager API
-        
-        ✅Fetch Carrier Name (recognises the network)
-        
-        ✅Fetch Country Code
-        
-        ✅Fetch SIM State (Subscription Details and Network availability)
-        
-        - [ ]  Fetch ICCID (Serial number of SIM)
-        
-        ✅Fetch SIM Slot Index
-        
-        ✅Fetch Subscription ID
-        
+        - [ ]  Fetch EID        
 
-**EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT,**
-
-**REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
+**EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT, REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
 
 ## Testing Methodologies
 
@@ -61,7 +41,7 @@ To mitigate this issue for the MVP we are creating a custom fingerprint that act
 
 **The app in detail in explained in the last section as LPA(APP)**
 
-Clone the [[repo](https://github.com/Blockchain-Powered-eSIM/LPA)](https://github.com/Blockchain-Powered-eSIM/LPA) and follow the readme to test the apk, the below results are accuired:
+Clone the [repo](https://github.com/Blockchain-Powered-eSIM/LPA) and follow the readme to test the apk, the below results are acquired:
 
 ### Without CARRIER PRIVILEGES (Current)
 
@@ -107,7 +87,7 @@ Within this app the users’ are identified uniquely based on a custom fingerpri
 
 </aside>. 
 
-## LPA Features and Rules
+## LPA Rules and Guidance
 
 ### LPA Integrity:
 
@@ -147,8 +127,11 @@ The LPA services provide necessary access to the services and data required by t
 8. Ensures access to the EID is restricted to only the LPA.
 9. **Profile Package Delivery:** Securely transmits and installs the Bound Profile Package to the eUICC
 
+## Features
 
-**<aside>**
-**💡 Our long term goal is to create an open source blockchain powered eSIM which provides an LPA and leverages an open source RSP(Remote SIM Provisioning) and relies only on eUICC manufacturers, resulting in accessibility of wide range of application in the modern world and provides the users’ more services. And exceeds the number of services that are defined above, Our App currently identifies a user based on their unique device fingerprint.**
+- Identify end users' uniquely 
+- Generate a keystore for end users'
+- Authenticate eSIM and deploy smart contract wallet for end users'
+- Simple UI to manage eSIM profiles and wallets.  
 
-**</aside>**
+This is work in progress and we the documentation will be updated as the applications are being build.
