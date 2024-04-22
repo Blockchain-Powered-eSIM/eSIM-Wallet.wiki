@@ -94,4 +94,6 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 - [SGP.26 RSP Test Certificates defintions Version 1.4](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.26-v1.4.pdf)
 - [RSP Architecture SGP.21 V3.1 1/Dec/23](https://www.gsma.com/esim/wp-content/uploads/2023/12/SGP.21-V3.1.pdf)
 
+**💡 Our long term goal is to create an open source blockchain powered eSIM which provides an LPA and leverages an open source RSP(Remote SIM Provisioning) and relies only on eUICC manufacturers, resulting in accessibility of wide range of application in the modern world and provides the users’ more services. And exceeds the number of services that are defined above, Our App currently identifies a user based on their unique device fingerprint.**
+
 ## _Look forward for specific wiki if you are interested in learning more about any components._
