@@ -1,7 +1,7 @@
 Welcome to the Key Management wiki of eSIM Wallet.
 _This wiki is documented with the motivation of breaking down Key Management of eSIM Wallet for everyone to understand._
 
-# Key Management
+# eSIM Wallet Key Management
 The below diagram explains a **non-custodial** key management approach of eSIM Wallet where end users' **private key is generated and stored** in their respective **mobile device within an secure environment**.
 <img width="903" alt="KM" src="https://github.com/Blockchain-Powered-eSIM/LPA/assets/75042859/1f34cdac-1496-40a4-8bb0-3fd1968bd00d">
 
