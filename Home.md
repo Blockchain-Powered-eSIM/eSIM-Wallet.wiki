@@ -1,21 +1,16 @@
-Welcome to the LPA wiki!
+Welcome to the eSIM Wallet wiki!
 
-_This wiki is documented with the motivation of breaking down LPA(Location Profile Assistant) for everyone to understand._
+_This wiki is documented with the motivation of breaking down eSIM Wallet mobile app for everyone to understand._
 
-Before getting into it, make sure to cover [breakdown of eSIM Technology and Key Integration Point for building an eSIM wallet](https://github.com/Blockchain-Powered-eSIM/LPA/wiki/eSIM-and-Key-Integration-Point) to understand traditional LPA.
+Before getting into it, [breakdown of eSIM Technology and Key Integration Point for building an eSIM wallet](https://github.com/Blockchain-Powered-eSIM/LPA/wiki/eSIM-and-Key-Integration-Point) will help in understanding the project's tech stack.
 
-# LPA
+# eSIM Wallet:
 
-Blockchain Powered eSIM LPA App is an open source project which provides simple UX for managing eSIM profiles and blockchain wallets to the end users.
-The below operations are work in progress to achieve EID access for to _identity end user_ uniquely for **Smart Contract Wallet** creation.
-
-- Access to the EID requires carrier privilege or the READ_PRIVILEGED_PHONE_STATE permission in Android as we are interacting with eUICC module.
-    - EUICC Manager API
-        - [ ]  Fetch EID        
-
+- Android App is under development at this moment.
+- Open source project which provides simple UX for managing eSIM profiles and non-custodial wallet to the end users.
+- Allow users to purchase eSIM and manage data subscriptions along with managing crypto funds using smart contract wallet.
 **EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT, REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
-
-## Testing Methodologies
+- The application identify end users' based on unique identifier from eSIM for **Smart Contract Wallet** creation.
 
 ### Motivation
 
@@ -51,7 +46,9 @@ Clone the [repo](https://github.com/Blockchain-Powered-eSIM/LPA) and follow the 
 ### With CARRIER PRIVILEGES
     
 
-## How to get CARRIER PRIVILEGES?
+## How to get (CARRIER PRIVILEGES? Work in progress)[https://github.com/Blockchain-Powered-eSIM/eSIM-Wallet/issues/44]
+
+## Testing Methodologies for MVP:
 
 ### Method 1: [Using Downloadable Test Profile](https://source.android.com/docs/core/connect/esim-test-profiles)
 
@@ -73,59 +70,16 @@ The device downloading the test profiles must have a test certificate issued by 
 [eSIM-as-a-service Solution Providers](https://www.gsma.com/solutions-and-impact/industry-services/device-services/gsma-esim-discovery) are alternates since some of them are providing eSIM bundles with flexible subscription plans, SDKs for development and testing.
 
 <aside>
-💡 In this scenario we will share an apk signature (SHA-1 or SHA-256) to include in our APK!
-
+💡 a) eSIM API/SDKs approach to integrate in app and test credits for testing.
+💡 b) In this scenario will share an apk signature (SHA-1 or SHA-256) to include in our APK!
 </aside>
 
-## App (LPA)
+**The development is moving forward with method 2.**
+
+## App
 
 The mobile application is being built using react native and eSIM android APIs.
 Within this app the users’ are identified uniquely based on a custom fingerprint and with a user identifier we create a smart contract wallet.
-
-<aside>
-💡 Our current LPA is an react native mobile apk that allows users to manage their eSIM wallets.
-
-</aside>. 
-
-## LPA Rules and Guidance
-
-### LPA Integrity:
-
-Assurance that the LPA has not been compromised or affected. The assurance SHALL be provided to the various Remote SIM Provisioning entities to ensure that the LPA can be trusted to execute the actions requested.
-
-Note: This could be linked with a certification process
-
-### LPA Mode:
-
-Defines the operational LPA Mode which is either LPA in the eUICC or in the Device.
-
-<aside>
-💡 In our case we always rely on the device mode.
-
-</aside>
-
-### LPA Proxy:
-
-A component of the Device used as a proxy between an Operator authorised platform and the corresponding Profile to manage the Profile’s content.
-
-<aside>
-💡 We are not managing eSIM Profiles at this moment.
-
-</aside>
-
-### LPA Service :
-
-The LPA services provide necessary access to the services and data required by the LPA functions for the following:
-
-1. The Root SM-DS address.
-2. The optionally stored default SM-DP+ address(es).
-3. Facilitates the reception of the Bound Profile Package in transfer from the LPA.
-4. Provides information regarding the installed Profiles and their Profile Metadata.
-5. Provides Local Profile Management
-6. Supports Remote Profile Management operations
-7. Provides functions for the LPA to authenticate and interact with the SM-DS.
-8. Ensures access to the EID is restricted to only the LPA.
-9. **Profile Package Delivery:** Securely transmits and installs the Bound Profile Package to the eUICC
 
 ## Features
 
@@ -134,4 +88,4 @@ The LPA services provide necessary access to the services and data required by t
 - Authenticate eSIM and deploy smart contract wallet for end users'
 - Simple UI to manage eSIM profiles and wallets.  
 
-This is work in progress and we the documentation will be updated as the applications are being build.
+This is work in progress and the documentation will be updated as the applications are being build.
