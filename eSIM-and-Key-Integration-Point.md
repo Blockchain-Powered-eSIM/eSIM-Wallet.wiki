@@ -40,8 +40,6 @@ _Secure handshakes_ are being made with **multiple entities**(depending on the a
 A functional element in the Device that provides the LPD, LDS and LUI features. Management of the profiles on the eSIM is generally done by the LPA, as it serves as a bridge between the SM-DP+ and the eUICC chip.  
 <img width="343" alt="Screenshot 2024-04-21 at 8 43 14 AM" src="https://github.com/Blockchain-Powered-eSIM/LPA/assets/75042859/0584af41-9675-499c-addb-209678f134f3">.  
 
-An app to be called a LPA there are [certain criteria](https://source.android.com/docs/core/connect/esim-euicc-api) to be met: 
-
 Besides the logic of calling `EuiccCardManager` and talking to eUICC, LPA apps must implement the following:
 
 - SM-DP+ client talking to SM-DP+ server to authenticate and download profiles
@@ -51,6 +49,46 @@ Besides the logic of calling `EuiccCardManager` and talking to eUICC, LPA apps
 - eSIM OTA
 
 Although more than one LPA app can be present in an Android phone, only one LPA can be selected to be the actual working LPA based on the priority defined in the `AndroidManifest.xml` file of each app.  
+
+## LPA Rules and Guidance
+
+### LPA Integrity:
+
+Assurance that the LPA has not been compromised or affected. The assurance SHALL be provided to the various Remote SIM Provisioning entities to ensure that the LPA can be trusted to execute the actions requested.
+
+Note: This process is linked with a certification process.
+
+### LPA Mode:
+
+Defines the operational LPA Mode which is either LPA in the eUICC or in the Device.
+
+<aside>
+💡 In our case we always rely on the device mode.
+
+</aside>
+
+### LPA Proxy:
+
+A component of the Device used as a proxy between an Operator authorised platform and the corresponding Profile to manage the Profile’s content.
+
+<aside>
+💡 The management of eSIM Profile's content w.r.t providers are managed off chain.
+
+</aside>
+
+### LPA Service :
+
+The LPA services provide necessary access to the services and data required by the LPA functions for the following:
+
+1. The Root SM-DS address.
+2. The optionally stored default SM-DP+ address(es).
+3. Facilitates the reception of the Bound Profile Package in transfer from the LPA.
+4. Provides information regarding the installed Profiles and their Profile Metadata.
+5. Provides Local Profile Management
+6. Supports Remote Profile Management operations
+7. Provides functions for the LPA to authenticate and interact with the SM-DS.
+8. Ensures access to the EID is restricted to only the LPA.
+9. **Profile Package Delivery:** Securely transmits and installs the Bound Profile Package to the eUICC
 
 # Key Integration Point for building an eSIM Wallet
 
@@ -87,7 +125,7 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 - [GSMA eSIM Whitepaper](https://www.gsma.com/esim/wp-content/uploads/2018/12/esim-whitepaper.pdf)
 - [Blockchain Powered eSIM First Draft](https://github.com/ArpitxGit/Blockchain-Powered-eSIM/wiki)
 - [Android Making an LPA App](https://source.android.com/docs/core/connect/esim-overview#making_an_lpa_app)
-- [OpenEUICC](https://gitea.angry.im/PeterCxy/OpenEUICC)(https://gitea.angry.im/PeterCxy/OpenEUICC)
+- [OpenEUICC](https://gitea.angry.im/PeterCxy/OpenEUICC)
 - [EID Definition and Assignment Process Version 1.0](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.29-1.0.pdf)
 - [GSMA eUICC PKI Certificate Policy Version 2.1](https://www.gsma.com/esim/wp-content/uploads/2021/02/SGP.14-v2.1.pdf)
 - **[Carrier privileges](https://source.android.com/docs/core/connect/esim-overview#carrier-privileges)**
@@ -98,6 +136,6 @@ We are interacting with the hardware layer of eSIM, the **eUICC Chip** where the
 - [SGP.26 RSP Test Certificates definitions Version 1.4](https://www.gsma.com/esim/wp-content/uploads/2020/07/SGP.26-v1.4.pdf)
 - [RSP Architecture SGP.21 V3.1 1/Dec/23](https://www.gsma.com/esim/wp-content/uploads/2023/12/SGP.21-V3.1.pdf)
 
-**💡 Our long term goal is to create an open source blockchain powered eSIM which provides an LPA and leverages an open source RSP(Remote SIM Provisioning) and relies only on eUICC manufacturers, resulting in accessibility of wide range of application in the modern world and provides the users’ more services. And exceeds the number of services that are defined above, Our App currently identifies a user based on their unique device fingerprint.**
+**💡 Our long term goal is to create an open source blockchain powered eSIM which provides an LPA and leverages an open source RSP(Remote SIM Provisioning) and relies only on eUICC manufacturers, resulting in accessibility of wide range of application and allowing more open ways to different parties to collaborate in the modern world and provides the users’ more services. And exceeds the number of services that are defined above.**
 
-## _Look forward for specific wiki if you are interested in learning more about any components._
+_Look forward for specific wiki if you are interested in learning more about any components._
