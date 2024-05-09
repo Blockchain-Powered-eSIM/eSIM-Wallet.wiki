@@ -12,7 +12,7 @@ Before getting into it, [breakdown of eSIM Technology and Key Integration Point 
 **EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT, REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
 - The application identify end users' based on unique identifier from eSIM for **Smart Contract Wallet** creation.
 
-## App
+### App
 
 The mobile application is being built using react native and eSIM android APIs.
 Within this app the users’ are identified uniquely based on a custom fingerprint and with a user identifier we create a smart contract wallet.
@@ -35,7 +35,7 @@ Successfully fetch EID and show it on the App UI.
 
 </aside>
 
-## Mitigation
+### Mitigation
 
 To mitigate this issue for the MVP we are creating a custom fingerprint that act as unique identifier for now.
 
@@ -44,7 +44,7 @@ To mitigate this issue for the MVP we are creating a custom fingerprint that act
 
 </aside>
 
-### Methodologies
+## Methodologies
 
 #### Without CARRIER PRIVILEGES (Current)
 
