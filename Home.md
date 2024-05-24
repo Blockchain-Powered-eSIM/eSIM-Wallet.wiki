@@ -9,8 +9,8 @@ Before getting into it, [breakdown of eSIM Technology and Key Integration Point 
 - Android App is under development at this moment.
 - Open source project which provides simple UX for managing eSIM profiles and non-custodial wallet to the end users.
 - Allow users to purchase eSIM and manage data subscriptions along with managing crypto funds using smart contract wallet.  
-**EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT, REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
 - The application identify end users' based on unique identifier from eSIM for **Smart Contract Wallet** creation.
+**EID AND ICCID ARE STORED ON EUICC SECURE ELEMENT, REQUIRES ACESS FROM CARRIER APPLICATIONS AND/OR SYSTEM APPLICATION .**
 
 ### App
 
