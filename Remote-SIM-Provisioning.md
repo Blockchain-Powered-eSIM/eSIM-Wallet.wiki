@@ -2,7 +2,7 @@ Remote SIM provisioning is a groundbreaking specification developed by the GSM A
 
 ---
 
-### **Key Aspects of eSIM and RSP**
+## **Key Aspects of eSIM and RSP**
 
 1. **Domains in eSIM:**
     - The eSIM structure is divided into three domains:
