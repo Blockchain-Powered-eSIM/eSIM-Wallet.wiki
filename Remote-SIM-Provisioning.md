@@ -204,3 +204,12 @@ entity in this context.*
     Out of scope.
 
 ---
+
+
+# OpenRSP:
+The current mechanism revolves around exchanging keys and signing certificates between the device and the mobile network operator (MNO). These keys and certificates are used to verify the authenticity of the device and establish a secure and encrypted connection. 
+And the security relies on trusted parties, The device manufacturers here play a crucial role along with OS to make sure not reveal eSIM profile. 
+This also makes the environment restricted and later a closed industry.
+
+Our motivation is to build open source public good, an Open Source RSP , providing open ways to different parties to collaborate for better and more privacy focused system adhering the principle of "Security by Design" that guides the development of trustworthy systems.
+Thinking with the motivation of improving the auth for eSIMs proving its validity or users' proving eSIM profile ownership to network providers without revealing private credentials and by utilising its core components we can do more than just communicate.
