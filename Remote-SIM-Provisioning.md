@@ -7,6 +7,9 @@ Remote SIM provisioning is a groundbreaking specification developed by the GSM A
 ---
 Besides the right of independent service providers to transmit commands of loading profiles to SIM-cards in the device has been amended and the possibility to store arrays of profiles in independent certified data centers (Subscriptions manager) has appeared.
 
+**We have solved this very problem of storing profiles by operators ,a very important privacy issue by providing a [**Smart Contract eSIM Wallet**](https://github.com/Blockchain-Powered-eSIM/smart-contract-suite) which is owned by User.**
+---
+
 ## **Key Aspects of eSIM and RSP**
 
 1. **Domains in eSIM:**
@@ -21,6 +24,15 @@ Besides the right of independent service providers to transmit commands of loadi
     - Requires that the personalization packet is decoded within the chip, preventing the dumping of sensitive information like Ki, OPc, and 5G keys.
 4. **Enterprise Ownership:**
     - The eSIM is owned by the enterprise, giving it control over security, applications, and operator profiles.
+
+---
+### **Core Components**
+
+- **eUICC (embedded Universal Integrated Circuit Card):** The hardware component that stores and manages operator profiles.
+- **LPA (Local Profile Assistant):** The software component on the device that manages eSIM profiles.
+- **SM-DP+ (Subscription Manager Data Preparation +):** The server that prepares and manages eSIM profiles.
+- **SM-DS (Subscription Manager Discovery Server):** The server that helps devices discover the SM-DP+ for profile download.
+- **Certification Authority (CA):** To issue and manage X.509 certificates for secure communications.
 
 ---
 
@@ -206,10 +218,15 @@ entity in this context.*
 ---
 
 
-# OpenRSP:
-The current mechanism revolves around exchanging keys and signing certificates between the device and the mobile network operator (MNO). These keys and certificates are used to verify the authenticity of the device and establish a secure and encrypted connection. 
-And the security relies on trusted parties, The device manufacturers here play a crucial role along with OS to make sure not reveal eSIM profile. 
-This also makes the environment restricted and later a closed industry.
+# OpenRSP
 
-Our motivation is to build open source public good, an Open Source RSP , providing open ways to different parties to collaborate for better and more privacy focused system adhering the principle of "Security by Design" that guides the development of trustworthy systems.
-Thinking with the motivation of improving the auth for eSIMs proving its validity or users' proving eSIM profile ownership to network providers without revealing private credentials and by utilising its core components we can do more than just communicate.
+> *As we can see that the current mechanism revolves around exchanging keys and signing certificates between the device and the mobile network operator (MNO). These keys and certificates are used to verify the authenticity of the device and establish a secure and encrypted connection.
+And the security relies on trusted parties, The device manufacturers here play a crucial role along with OS to make sure not reveal eSIM profile.
+This also makes the environment restricted and later a closed industry.*
+> 
+> 
+> **Taking the challenge of creating an open-source Remote SIM Provisioning (RSP) system for the modern digital world with secure by design and truly trustless approach.**
+>
+
+_Our motivation is to build an **Open Source RSP** (OpenRSP), providing open ways to different parties to collaborate for better and more privacy focused system adhering the principle of "Security by Design" that guides the development of trustworthy systems.
+Thinking with the motivation of improving the auth for eSIMs proving its validity or users' proving eSIM profile ownership to network providers without revealing private credentials and by utilising its core components we can do more than just communicate._
