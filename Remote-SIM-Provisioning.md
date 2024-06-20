@@ -61,6 +61,8 @@ Remote provisioning on the host device is facilitated by the Local Profile Assis
     - The SM provides the requested carrier profile in an encrypted form that only the eUICC can decrypt and install, ensuring the security of the network authentication key.  
 
 ---
+<img width="1223" alt="RSP, Interfaces" src="https://github.com/Blockchain-Powered-eSIM/eSIM-Wallet/assets/75042859/bee34b70-f86c-40c8-8e68-5c42cd408db7">
+Existing RSP, Multiple Interactions between different entities for establishing secure communication.
 
 ## All Interfaces for Remote SIM Provisiong:
 
