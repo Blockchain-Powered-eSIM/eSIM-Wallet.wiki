@@ -220,9 +220,9 @@ entity in this context.*
 ---
 
 
-# OpenRSP
+# [OpenRSP](https://github.com/Blockchain-Powered-eSIM/OpenRSP)
 
-> *As we can see that the current mechanism revolves around exchanging keys and signing certificates between the device and the mobile network operator (MNO). These keys and certificates are used to verify the authenticity of the device and establish a secure and encrypted connection.
+> *As we can see that the current mechanism revolves around signing and exchanging keys/certificates between the device and the mobile network operator (MNO). These keys and certificates are used to verify the authenticity of the device and establish a secure and encrypted connection.
 And the security relies on trusted parties, The device manufacturers here play a crucial role along with OS to make sure not reveal eSIM profile.
 This also makes the environment restricted and later a closed industry.*
 > 
