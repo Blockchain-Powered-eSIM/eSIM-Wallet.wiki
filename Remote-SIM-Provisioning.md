@@ -1,5 +1,9 @@
 Remote SIM provisioning is a groundbreaking specification developed by the GSM Association (GSMA) that enables the remote activation of the subscriber identity module (SIM) embedded in various portable devices like smartphones, smartwatches, fitness bands, and tablets. This technology is part of the broader eSIM (embedded SIM) specification.
 
+When a consumer select a telco plan to subscribe , the intent initiates this protocol, it creates an eSIM profile, manages and delivers to respective consumer device following with installation and activation.
+
+<img width="937" alt="Screenshot 2024-10-14 at 9 10 32 PM" src="https://github.com/user-attachments/assets/b8b69571-2d4e-4e80-850a-b5e867434349">
+
 ---
 > "**This new specification gives consumers the freedom to remotely connect devices, such as wearables, to a mobile network of their choice and continues to evolve the process of connecting new and innovative devices**"
                                                                              - *Alex Sinclair, Chief Technology Officer, GSMA.*
@@ -48,6 +52,9 @@ Remote provisioning on the host device is facilitated by the Local Profile Assis
 - **Universal Discovery Service:** Provided by the GSMA for discovering SM addresses.
 
 ---
+
+<img width="911" alt="Screenshot 2024-10-09 at 4 33 40 PM" src="https://github.com/user-attachments/assets/837164db-3ade-431b-a16f-53724a9b87b0">
+
 
 ### **Provisioning Steps**
 
