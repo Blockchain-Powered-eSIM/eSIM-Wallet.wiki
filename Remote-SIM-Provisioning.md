@@ -9,9 +9,9 @@ When a consumer select a telco plan to subscribe , the intent initiates this pro
                                                                              - *Alex Sinclair, Chief Technology Officer, GSMA.*
 >
 ---
-Besides the right of independent service providers to transmit commands of loading profiles to SIM-cards in the device has been amended and the possibility to store arrays of profiles in independent certified data centers (Subscriptions manager) has appeared.
+Besides the right of independent service providers to transmit commands of loading profiles to SIM-cards in the device has been amended and the possibility to store arrays of profiles in independent certified data centres (Subscriptions manager) has appeared.
 
-**We have solved this very problem of storing profiles by operators ,a very important privacy issue by providing a [**Smart Contract eSIM Wallet**](https://github.com/Blockchain-Powered-eSIM/smart-contract-suite) which is owned by User.**
+**[**Smart Contract eSIM Wallet**](https://github.com/Blockchain-Powered-eSIM/smart-contract-suite) improves the distribution of eSIMs where a self custodial smart wallet is owned by the user and allowing them to purchase data plans and subscription from various providers with portable wallet where purchase transactions are settled [ethereum blockchain](https://ethereum.org/).**
 ---
 
 ## **Key Aspects of eSIM and RSP**
